@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ode xmlns="http://www.exelearning.org/xsd/elpx" version="3.0">
+  <id>d27ba091-4aff-4856-adf3-a9be8501436e</id>
+  <title>Atlas Lingüístico de las Lenguas del Mundo en Peligro de Extinción (2.º ESO)</title>
+  <subtitle>Situación de Aprendizaje - Lengua Castellana y Literatura</subtitle>
+  <author>Docente 2.º ESO</author>
+  <license>creative commons: attribution - share alike 4.0</license>
+  <description>Proyecto educativo para 2.º de ESO sobre lenguas en peligro de extinción integrando investigación digital, protección de datos, curación de contenidos, línea temporal y evaluación.</description>
+  <language>es</language>
+  <exportType>elpx</exportType>
+  <created>2026-12-11T10:12:14Z</created>
+  <modified>2026-12-11T10:12:14Z</modified>
+  <odeNavStructures>
+    <odeNavStructure>
+      <id>cb54704d-ccd3-4307-aa4d-610e3f24eb98</id>
+      <parentId>d27ba091-4aff-4856-adf3-a9be8501436e</parentId>
+      <title>1. Presentación del Proyecto (Tarea 2.1)</title>
+      <navOrder>1</navOrder>
+      <iconName></iconName>
+      <odePagStructures>
+        <odePagStructure>
+          <id>803e6f42-4e31-43d3-984f-6deb61d8a450</id>
+          <odeNavStructureId>cb54704d-ccd3-4307-aa4d-610e3f24eb98</odeNavStructureId>
+          <blockName>Texto</blockName>
+          <blockOrder>1</blockOrder>
+          <odeComponents>
+            <odeComponent>
+              <id>a5f994bb-6958-40bd-8500-e13ed951f395</id>
+              <odePagStructureId>803e6f42-4e31-43d3-984f-6deb61d8a450</odePagStructureId>
+              <odeComponentOrder>1</odeComponentOrder>
+              <typeName>text</typeName>
+              <htmlView>&lt;h2&gt;Presentación y Descripción del Proyecto&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Título:&lt;/strong&gt; Atlas Lingüístico de las Lenguas del Mundo en Peligro de Extinción.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nivel y materias implicadas:&lt;/strong&gt; 2.º de ESO (Lengua Castellana y Literatura, con la colaboración de Ciencias Sociales y Tecnología y Digitalización).&lt;/p&gt;
+&lt;p&gt;Con este trabajo el alumnado se familiarizará con lenguas de las que jamás ha escuchado hablar, abriendo su mente a distintas realidades, ya que cada lengua constituye no solo un vehículo de comunicación, sino una forma única de ver el mundo que desaparece cuando se extingue la lengua.&lt;/p&gt;
+&lt;h3&gt;Desarrollo y fases del proyecto&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Duración estimada:&lt;/strong&gt; Dos semanas (8-10 horas lectivas en Lengua y Literatura, más apoyo interdisciplinar).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Semana 1 (Selección e investigación):&lt;/strong&gt; Cada alumno/a buscará tres lenguas o dialectos en peligro de extinción de un área lingüística determinada, que deberán contar con la aprobación docente antes de iniciar la investigación. Posteriormente investigarán siguiendo estas directrices adaptadas a 2.º de ESO:
+    &lt;ul&gt;
+      &lt;li&gt;Dónde se habla esa lengua (ubicación geográfica).&lt;/li&gt;
+      &lt;li&gt;Número aproximado de hablantes.&lt;/li&gt;
+      &lt;li&gt;Estructura básica de la lengua.&lt;/li&gt;
+      &lt;li&gt;Características principales o curiosidades culturales/lingüísticas.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Semana 2 (Creación del Atlas y exposición):&lt;/strong&gt; Volcado de los datos en una presentación digital y creación conjunta, con la ayuda del profesorado de Tecnología y Digitalización, de nuestro particular &lt;em&gt;Atlas Lingüístico Mundial&lt;/em&gt;. Finalmente, cada estudiante expondrá su trabajo en clase para sensibilizar al grupo sobre la necesidad de salvaguardar la diversidad lingüística mundial.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Metodología en el aula:&lt;/strong&gt; En las sesiones con ordenadores, además del rol mediador del docente, se fomentará el &lt;em&gt;aprendizaje colaborativo entre iguales&lt;/em&gt; para que el alumnado se ayude mutuamente y evitar bloqueos técnicos.&lt;/p&gt;</htmlView>
+              <jsonProperties>{&quot;content&quot;: &quot;&lt;h2&gt;Presentación y Descripción del Proyecto&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Título:&lt;/strong&gt; Atlas Lingüístico de las Lenguas del Mundo en Peligro de Extinción.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Nivel y materias implicadas:&lt;/strong&gt; 2.º de ESO (Lengua Castellana y Literatura, con la colaboración de Ciencias Sociales y Tecnología y Digitalización).&lt;/p&gt;\n&lt;p&gt;Con este trabajo el alumnado se familiarizará con lenguas de las que jamás ha escuchado hablar, abriendo su mente a distintas realidades, ya que cada lengua constituye no solo un vehículo de comunicación, sino una forma única de ver el mundo que desaparece cuando se extingue la lengua.&lt;/p&gt;\n&lt;h3&gt;Desarrollo y fases del proyecto&lt;/h3&gt;\n&lt;ul&gt;\n  &lt;li&gt;&lt;strong&gt;Duración estimada:&lt;/strong&gt; Dos semanas (8-10 horas lectivas en Lengua y Literatura, más apoyo interdisciplinar).&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Semana 1 (Selección e investigación):&lt;/strong&gt; Cada alumno/a buscará tres lenguas o dialectos en peligro de extinción de un área lingüística determinada, que deberán contar con la aprobación docente antes de iniciar la investigación. Posteriormente investigarán siguiendo estas directrices adaptadas a 2.º de ESO:\n    &lt;ul&gt;\n      &lt;li&gt;Dónde se habla esa lengua (ubicación geográfica).&lt;/li&gt;\n      &lt;li&gt;Número aproximado de hablantes.&lt;/li&gt;\n      &lt;li&gt;Estructura básica de la lengua.&lt;/li&gt;\n      &lt;li&gt;Características principales o curiosidades culturales/lingüísticas.&lt;/li&gt;\n    &lt;/ul&gt;\n  &lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Semana 2 (Creación del Atlas y exposición):&lt;/strong&gt; Volcado de los datos en una presentación digital y creación conjunta, con la ayuda del profesorado de Tecnología y Digitalización, de nuestro particular &lt;em&gt;Atlas Lingüístico Mundial&lt;/em&gt;. Finalmente, cada estudiante expondrá su trabajo en clase para sensibilizar al grupo sobre la necesidad de salvaguardar la diversidad lingüística mundial.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Metodología en el aula:&lt;/strong&gt; En las sesiones con ordenadores, además del rol mediador del docente, se fomentará el &lt;em&gt;aprendizaje colaborativo entre iguales&lt;/em&gt; para que el alumnado se ayude mutuamente y evitar bloqueos técnicos.&lt;/p&gt;&quot;}</jsonProperties>
+            </odeComponent>
+          </odeComponents>
+        </odePagStructure>
+      </odePagStructures>
+    </odeNavStructure>
+    <odeNavStructure>
+      <id>25296db6-9e0b-4f90-ba06-4a082c617a2d</id>
+      <parentId>d27ba091-4aff-4856-adf3-a9be8501436e</parentId>
+      <title>2. Protección de Datos y Derechos Digitales (Tarea 2.3)</title>
+      <navOrder>2</navOrder>
+      <iconName></iconName>
+      <odePagStructures>
+        <odePagStructure>
+          <id>8b8cfbc6-dec7-49c1-a061-d961403a69ed</id>
+          <odeNavStructureId>25296db6-9e0b-4f90-ba06-4a082c617a2d</odeNavStructureId>
+          <blockName>Texto</blockName>
+          <blockOrder>1</blockOrder>
+          <odeComponents>
+            <odeComponent>
+              <id>a439f78c-85b6-4a8f-93a2-bf7029d83929</id>
+              <odePagStructureId>8b8cfbc6-dec7-49c1-a061-d961403a69ed</odePagStructureId>
+              <odeComponentOrder>1</odeComponentOrder>
+              <typeName>text</typeName>
+              <htmlView>&lt;h2&gt;Protección de Datos Personales y Garantías de Derechos Digitales (Tarea 2.3)&lt;/h2&gt;
+&lt;p&gt;Antes de comenzar la búsqueda de información y el uso de herramientas digitales, es fundamental respetar la propiedad intelectual y la privacidad en el entorno educativo:&lt;/p&gt;
+&lt;h3&gt;1. Licencias de uso en Internet&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Copyright (©):&lt;/strong&gt; Todos los derechos reservados. No se puede usar sin permiso explícito del autor; solo se permiten pequeños fragmentos educativos mediante el &lt;em&gt;derecho de cita&lt;/em&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Dominio Público:&lt;/strong&gt; Sin restricciones y con libertad total de uso (pasa a dominio público a los 70 u 80 años tras la muerte del autor). Buena práctica: citar siempre la autoría.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Copyleft:&lt;/strong&gt; Derechos cedidos permitiendo modificar la obra, pero exigiendo que las versiones derivadas mantengan la misma licencia abierta.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Creative Commons (CC):&lt;/strong&gt; Licencia flexible que combina condiciones según el autor (por ejemplo, &lt;em&gt;CC0&lt;/em&gt;: autoría cedida en vida sin obligación de cita).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Software Libre:&lt;/strong&gt; Específica para programas; permite estudiar, copiar, modificar y compartir el código.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;2. Decálogo de Seguridad y Protección de Datos (RGPD)&lt;/h3&gt;
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;Respeto a la Privacidad:&lt;/strong&gt; Profesorado y alumnado deben cuidar la privacidad e intimidad de los menores.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Responsabilidad del Centro:&lt;/strong&gt; El colegio o instituto debe formar en principios de protección de datos.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Información Clara:&lt;/strong&gt; El centro informará claramente del uso de datos para la función educativa.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Reglamento Europeo (RGPD):&lt;/strong&gt; Derecho a conocer quién es el responsable de los datos y cómo contactar con el Delegado de Protección de Datos.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Consentimiento:&lt;/strong&gt; Para usos distintos a la educación se pedirá permiso explícito y podrás oponerte.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Apps Seguras:&lt;/strong&gt; Solo se deben usar aplicaciones con políticas de privacidad transparentes y seguras.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Protocolos TIC:&lt;/strong&gt; Se deben seguir las guías y directrices oficiales del centro escolar.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Canales Oficiales:&lt;/strong&gt; La comunicación escolar debe realizarse por plataformas del centro (correo corporativo o aula virtual).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Mensajería Instantánea:&lt;/strong&gt; No se recomienda WhatsApp entre profesorado, familias y alumnado (salvo urgencias o excursiones).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Fotos en Eventos:&lt;/strong&gt; Las imágenes grabadas por familias en festivales o deportes son exclusivamente para uso personal y doméstico.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;¡Recuerda!&lt;/strong&gt; Está prohibido publicar fotos o vídeos de compañeros o personal sin su consentimiento. Respetar la privacidad previene el &lt;em&gt;sexting&lt;/em&gt;, el ciberacoso y el &lt;em&gt;grooming&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;resources/infografia_proteccion_datos.pdf&quot; target=&quot;_blank&quot;&gt;📄 Abrir infografía completa en PDF (Licencias Digitales, Seguridad y Protección de Datos)&lt;/a&gt;&lt;/p&gt;
+&lt;iframe src=&quot;resources/infografia_proteccion_datos.pdf&quot; width=&quot;100%&quot; height=&quot;550&quot; style=&quot;border:1px solid #ccc;&quot;&gt;&lt;/iframe&gt;</htmlView>
+              <jsonProperties>{&quot;content&quot;: &quot;&lt;h2&gt;Protección de Datos Personales y Garantías de Derechos Digitales (Tarea 2.3)&lt;/h2&gt;\n&lt;p&gt;Antes de comenzar la búsqueda de información y el uso de herramientas digitales, es fundamental respetar la propiedad intelectual y la privacidad en el entorno educativo:&lt;/p&gt;\n&lt;h3&gt;1. Licencias de uso en Internet&lt;/h3&gt;\n&lt;ul&gt;\n  &lt;li&gt;&lt;strong&gt;Copyright (©):&lt;/strong&gt; Todos los derechos reservados. No se puede usar sin permiso explícito del autor; solo se permiten pequeños fragmentos educativos mediante el &lt;em&gt;derecho de cita&lt;/em&gt;.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Dominio Público:&lt;/strong&gt; Sin restricciones y con libertad total de uso (pasa a dominio público a los 70 u 80 años tras la muerte del autor). Buena práctica: citar siempre la autoría.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Copyleft:&lt;/strong&gt; Derechos cedidos permitiendo modificar la obra, pero exigiendo que las versiones derivadas mantengan la misma licencia abierta.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Creative Commons (CC):&lt;/strong&gt; Licencia flexible que combina condiciones según el autor (por ejemplo, &lt;em&gt;CC0&lt;/em&gt;: autoría cedida en vida sin obligación de cita).&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Software Libre:&lt;/strong&gt; Específica para programas; permite estudiar, copiar, modificar y compartir el código.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;2. Decálogo de Seguridad y Protección de Datos (RGPD)&lt;/h3&gt;\n&lt;ol&gt;\n  &lt;li&gt;&lt;strong&gt;Respeto a la Privacidad:&lt;/strong&gt; Profesorado y alumnado deben cuidar la privacidad e intimidad de los menores.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Responsabilidad del Centro:&lt;/strong&gt; El colegio o instituto debe formar en principios de protección de datos.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Información Clara:&lt;/strong&gt; El centro informará claramente del uso de datos para la función educativa.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Reglamento Europeo (RGPD):&lt;/strong&gt; Derecho a conocer quién es el responsable de los datos y cómo contactar con el Delegado de Protección de Datos.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Consentimiento:&lt;/strong&gt; Para usos distintos a la educación se pedirá permiso explícito y podrás oponerte.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Apps Seguras:&lt;/strong&gt; Solo se deben usar aplicaciones con políticas de privacidad transparentes y seguras.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Protocolos TIC:&lt;/strong&gt; Se deben seguir las guías y directrices oficiales del centro escolar.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Canales Oficiales:&lt;/strong&gt; La comunicación escolar debe realizarse por plataformas del centro (correo corporativo o aula virtual).&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Mensajería Instantánea:&lt;/strong&gt; No se recomienda WhatsApp entre profesorado, familias y alumnado (salvo urgencias o excursiones).&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Fotos en Eventos:&lt;/strong&gt; Las imágenes grabadas por familias en festivales o deportes son exclusivamente para uso personal y doméstico.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;&lt;strong&gt;¡Recuerda!&lt;/strong&gt; Está prohibido publicar fotos o vídeos de compañeros o personal sin su consentimiento. Respetar la privacidad previene el &lt;em&gt;sexting&lt;/em&gt;, el ciberacoso y el &lt;em&gt;grooming&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;a href=&quot;resources/infografia_proteccion_datos.pdf&quot; target=&quot;_blank&quot;&gt;📄 Abrir infografía completa en PDF (Licencias Digitales, Seguridad y Protección de Datos)&lt;/a&gt;&lt;/p&gt;\n&lt;iframe src=&quot;resources/infografia_proteccion_datos.pdf&quot; width=&quot;100%&quot; height=&quot;550&quot; style=&quot;border:1px solid #ccc;&quot;&gt;&lt;/iframe&gt;&quot;}</jsonProperties>
+            </odeComponent>
+          </odeComponents>
+        </odePagStructure>
+      </odePagStructures>
+    </odeNavStructure>
+    <odeNavStructure>
+      <id>dd1b9419-29af-4e91-8646-20c1562f7608</id>
+      <parentId>d27ba091-4aff-4856-adf3-a9be8501436e</parentId>
+      <title>3. Producto Final y Herramientas (Tarea 4.1)</title>
+      <navOrder>3</navOrder>
+      <iconName></iconName>
+      <odePagStructures>
+        <odePagStructure>
+          <id>1ab16268-766f-4cb4-9624-2c8c277cb929</id>
+          <odeNavStructureId>dd1b9419-29af-4e91-8646-20c1562f7608</odeNavStructureId>
+          <blockName>Texto</blockName>
+          <blockOrder>1</blockOrder>
+          <odeComponents>
+            <odeComponent>
+              <id>43da1290-5772-45da-bf32-7d1f81061d6d</id>
+              <odePagStructureId>1ab16268-766f-4cb4-9624-2c8c277cb929</odePagStructureId>
+              <odeComponentOrder>1</odeComponentOrder>
+              <typeName>text</typeName>
+              <htmlView>&lt;h2&gt;Descripción del Producto Final y Herramientas (Tarea 4.1)&lt;/h2&gt;
+&lt;p&gt;El alumnado elaborará de manera individual una &lt;strong&gt;presentación visual en Canva&lt;/strong&gt; sobre las lenguas en peligro de extinción investigadas, que servirá como apoyo gráfico para su exposición oral ante la clase y pasará a formar parte del &lt;strong&gt;Atlas Lingüístico del Mundo&lt;/strong&gt; creado colaborativamente por todo el grupo de 2.º de ESO.&lt;/p&gt;
+&lt;h3&gt;Herramientas digitales empleadas&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Fase de investigación:&lt;/strong&gt; Uso de los ordenadores del aula para consultar &lt;strong&gt;Wikipedia&lt;/strong&gt; y otros portales de contenidos especializados, favoreciendo la accesibilidad y el acompañamiento directo del docente.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Fase de diseño del producto final:&lt;/strong&gt; Elaboración de la presentación en &lt;strong&gt;Canva&lt;/strong&gt;. Al disponer el docente de una cuenta &lt;em&gt;Canva Pro / Educativo&lt;/em&gt; e invitar al alumnado al equipo de clase, este tendrá acceso a funciones y recursos gráficos avanzados para lograr una presentación más completa.&lt;/li&gt;
+&lt;/ul&gt;</htmlView>
+              <jsonProperties>{&quot;content&quot;: &quot;&lt;h2&gt;Descripción del Producto Final y Herramientas (Tarea 4.1)&lt;/h2&gt;\n&lt;p&gt;El alumnado elaborará de manera individual una &lt;strong&gt;presentación visual en Canva&lt;/strong&gt; sobre las lenguas en peligro de extinción investigadas, que servirá como apoyo gráfico para su exposición oral ante la clase y pasará a formar parte del &lt;strong&gt;Atlas Lingüístico del Mundo&lt;/strong&gt; creado colaborativamente por todo el grupo de 2.º de ESO.&lt;/p&gt;\n&lt;h3&gt;Herramientas digitales empleadas&lt;/h3&gt;\n&lt;ul&gt;\n  &lt;li&gt;&lt;strong&gt;Fase de investigación:&lt;/strong&gt; Uso de los ordenadores del aula para consultar &lt;strong&gt;Wikipedia&lt;/strong&gt; y otros portales de contenidos especializados, favoreciendo la accesibilidad y el acompañamiento directo del docente.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Fase de diseño del producto final:&lt;/strong&gt; Elaboración de la presentación en &lt;strong&gt;Canva&lt;/strong&gt;. Al disponer el docente de una cuenta &lt;em&gt;Canva Pro / Educativo&lt;/em&gt; e invitar al alumnado al equipo de clase, este tendrá acceso a funciones y recursos gráficos avanzados para lograr una presentación más completa.&lt;/li&gt;\n&lt;/ul&gt;&quot;}</jsonProperties>
+            </odeComponent>
+          </odeComponents>
+        </odePagStructure>
+      </odePagStructures>
+    </odeNavStructure>
+    <odeNavStructure>
+      <id>9ebe24f9-e1db-42f4-ae3c-ab5e635c731e</id>
+      <parentId>d27ba091-4aff-4856-adf3-a9be8501436e</parentId>
+      <title>4. Curación de Contenidos (Tarea 5.1)</title>
+      <navOrder>4</navOrder>
+      <iconName></iconName>
+      <odePagStructures>
+        <odePagStructure>
+          <id>4736c09f-9beb-408c-b745-cc7c6ffe71b8</id>
+          <odeNavStructureId>9ebe24f9-e1db-42f4-ae3c-ab5e635c731e</odeNavStructureId>
+          <blockName>Texto</blockName>
+          <blockOrder>1</blockOrder>
+          <odeComponents>
+            <odeComponent>
+              <id>9cedc56a-0833-41b2-809b-30f737008090</id>
+              <odePagStructureId>4736c09f-9beb-408c-b745-cc7c6ffe71b8</odePagStructureId>
+              <odeComponentOrder>1</odeComponentOrder>
+              <typeName>text</typeName>
+              <htmlView>&lt;h2&gt;Herramientas de Curación de Contenidos (Tarea 5.1)&lt;/h2&gt;
+&lt;p&gt;Para guiar la búsqueda de información fiable y organizar los recursos didácticos del proyecto, se han diseñado dos espacios de curación de contenidos (uno destinado al docente y otro al alumnado):&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Tablero Symbaloo (Webmix de recursos):&lt;/strong&gt; &lt;a href=&quot;https://www.symbaloo.com/shared/AAAABeUnF4QAA41_0ykDgA==&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;https://www.symbaloo.com/shared/AAAABeUnF4QAA41_0ykDgA==&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Muro colaborativo Padlet (Organización y recursos):&lt;/strong&gt; &lt;a href=&quot;https://padlet.com/mcartun753/mi-organizacion-s025iqkx2a77ih8ow3er&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;https://padlet.com/mcartun753/mi-organizacion-s025iqkx2a77ih8ow3er&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Vista embebida de Symbaloo&lt;/h3&gt;
+&lt;iframe src=&quot;https://www.symbaloo.com/embed/shared/AAAABeUnF4QAA41_0ykDgA==&quot; width=&quot;100%&quot; height=&quot;480&quot; frameborder=&quot;0&quot; style=&quot;border:1px solid #ccc;&quot;&gt;&lt;/iframe&gt;
+&lt;h3&gt;Vista embebida de Padlet&lt;/h3&gt;
+&lt;iframe src=&quot;https://padlet.com/embed/s025iqkx2a77ih8ow3er&quot; width=&quot;100%&quot; height=&quot;480&quot; frameborder=&quot;0&quot; style=&quot;border:1px solid #ccc;&quot;&gt;&lt;/iframe&gt;</htmlView>
+              <jsonProperties>{&quot;content&quot;: &quot;&lt;h2&gt;Herramientas de Curación de Contenidos (Tarea 5.1)&lt;/h2&gt;\n&lt;p&gt;Para guiar la búsqueda de información fiable y organizar los recursos didácticos del proyecto, se han diseñado dos espacios de curación de contenidos (uno destinado al docente y otro al alumnado):&lt;/p&gt;\n&lt;ul&gt;\n  &lt;li&gt;&lt;strong&gt;Tablero Symbaloo (Webmix de recursos):&lt;/strong&gt; &lt;a href=&quot;https://www.symbaloo.com/shared/AAAABeUnF4QAA41_0ykDgA==&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;https://www.symbaloo.com/shared/AAAABeUnF4QAA41_0ykDgA==&lt;/a&gt;&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Muro colaborativo Padlet (Organización y recursos):&lt;/strong&gt; &lt;a href=&quot;https://padlet.com/mcartun753/mi-organizacion-s025iqkx2a77ih8ow3er&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;https://padlet.com/mcartun753/mi-organizacion-s025iqkx2a77ih8ow3er&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;Vista embebida de Symbaloo&lt;/h3&gt;\n&lt;iframe src=&quot;https://www.symbaloo.com/embed/shared/AAAABeUnF4QAA41_0ykDgA==&quot; width=&quot;100%&quot; height=&quot;480&quot; frameborder=&quot;0&quot; style=&quot;border:1px solid #ccc;&quot;&gt;&lt;/iframe&gt;\n&lt;h3&gt;Vista embebida de Padlet&lt;/h3&gt;\n&lt;iframe src=&quot;https://padlet.com/embed/s025iqkx2a77ih8ow3er&quot; width=&quot;100%&quot; height=&quot;480&quot; frameborder=&quot;0&quot; style=&quot;border:1px solid #ccc;&quot;&gt;&lt;/iframe&gt;&quot;}</jsonProperties>
+            </odeComponent>
+          </odeComponents>
+        </odePagStructure>
+      </odePagStructures>
+    </odeNavStructure>
+    <odeNavStructure>
+      <id>74e62475-fde3-4355-a15c-bfdd46975851</id>
+      <parentId>d27ba091-4aff-4856-adf3-a9be8501436e</parentId>
+      <title>5. Línea Temporal (Tarea 7.1)</title>
+      <navOrder>5</navOrder>
+      <iconName></iconName>
+      <odePagStructures>
+        <odePagStructure>
+          <id>7ed8611a-5d9a-42d6-bb29-6e95db72ba5a</id>
+          <odeNavStructureId>74e62475-fde3-4355-a15c-bfdd46975851</odeNavStructureId>
+          <blockName>Texto</blockName>
+          <blockOrder>1</blockOrder>
+          <odeComponents>
+            <odeComponent>
+              <id>a4fcc847-a3a0-446c-8fa3-a286bc690252</id>
+              <odePagStructureId>7ed8611a-5d9a-42d6-bb29-6e95db72ba5a</odePagStructureId>
+              <odeComponentOrder>1</odeComponentOrder>
+              <typeName>text</typeName>
+              <htmlView>&lt;h2&gt;Línea Temporal del Proyecto (Tarea 7.1)&lt;/h2&gt;
+&lt;p&gt;Organización cronológica de las actividades y tareas del proyecto a lo largo de las sesiones previstas:&lt;/p&gt;
+&lt;p&gt;🔗 &lt;strong&gt;Enlace directo a la línea temporal interactiva en Canva:&lt;/strong&gt; &lt;a href=&quot;https://www.canva.com/design/DAHb15I3ZRQ/DRG6jkHAIKwPnHciOsRLHg/edit&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Ver Línea Temporal del Proyecto en Canva&lt;/a&gt;&lt;/p&gt;
+&lt;iframe src=&quot;https://www.canva.com/design/DAHb15I3ZRQ/DRG6jkHAIKwPnHciOsRLHg/view?embed&quot; width=&quot;100%&quot; height=&quot;500&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot; style=&quot;border:1px solid #ccc;&quot;&gt;&lt;/iframe&gt;
+&lt;h3&gt;Secuenciación resumida de fases&lt;/h3&gt;
+&lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; style=&quot;width:100%; border-collapse:collapse;&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr style=&quot;background-color:#1a5276; color:#ffffff;&quot;&gt;
+      &lt;th&gt;Fase&lt;/th&gt;
+      &lt;th&gt;Tarea&lt;/th&gt;
+      &lt;th&gt;Temporalización&lt;/th&gt;
+      &lt;th&gt;Descripción&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;Fase 1&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;Investigación de las lenguas&lt;/td&gt;
+      &lt;td&gt;8 horas (Semana 1)&lt;/td&gt;
+      &lt;td&gt;Selección de 3 lenguas/dialectos en extinción, aprobación docente y búsqueda de información guiada.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;Fase 2&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;Elaboración de la presentación&lt;/td&gt;
+      &lt;td&gt;4 horas (Semana 2)&lt;/td&gt;
+      &lt;td&gt;Volcado de datos en Canva e integración en el Atlas Lingüístico del aula.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;Fase 3&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;Exposición oral&lt;/td&gt;
+      &lt;td&gt;2 horas (Semana 2)&lt;/td&gt;
+      &lt;td&gt;Defensa oral ante el grupo usando la pizarra digital.&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</htmlView>
+              <jsonProperties>{&quot;content&quot;: &quot;&lt;h2&gt;Línea Temporal del Proyecto (Tarea 7.1)&lt;/h2&gt;\n&lt;p&gt;Organización cronológica de las actividades y tareas del proyecto a lo largo de las sesiones previstas:&lt;/p&gt;\n&lt;p&gt;🔗 &lt;strong&gt;Enlace directo a la línea temporal interactiva en Canva:&lt;/strong&gt; &lt;a href=&quot;https://www.canva.com/design/DAHb15I3ZRQ/DRG6jkHAIKwPnHciOsRLHg/edit&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Ver Línea Temporal del Proyecto en Canva&lt;/a&gt;&lt;/p&gt;\n&lt;iframe src=&quot;https://www.canva.com/design/DAHb15I3ZRQ/DRG6jkHAIKwPnHciOsRLHg/view?embed&quot; width=&quot;100%&quot; height=&quot;500&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot; style=&quot;border:1px solid #ccc;&quot;&gt;&lt;/iframe&gt;\n&lt;h3&gt;Secuenciación resumida de fases&lt;/h3&gt;\n&lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; style=&quot;width:100%; border-collapse:collapse;&quot;&gt;\n  &lt;thead&gt;\n    &lt;tr style=&quot;background-color:#1a5276; color:#ffffff;&quot;&gt;\n      &lt;th&gt;Fase&lt;/th&gt;\n      &lt;th&gt;Tarea&lt;/th&gt;\n      &lt;th&gt;Temporalización&lt;/th&gt;\n      &lt;th&gt;Descripción&lt;/th&gt;\n    &lt;/tr&gt;\n  &lt;/thead&gt;\n  &lt;tbody&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;strong&gt;Fase 1&lt;/strong&gt;&lt;/td&gt;\n      &lt;td&gt;Investigación de las lenguas&lt;/td&gt;\n      &lt;td&gt;8 horas (Semana 1)&lt;/td&gt;\n      &lt;td&gt;Selección de 3 lenguas/dialectos en extinción, aprobación docente y búsqueda de información guiada.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;strong&gt;Fase 2&lt;/strong&gt;&lt;/td&gt;\n      &lt;td&gt;Elaboración de la presentación&lt;/td&gt;\n      &lt;td&gt;4 horas (Semana 2)&lt;/td&gt;\n      &lt;td&gt;Volcado de datos en Canva e integración en el Atlas Lingüístico del aula.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;strong&gt;Fase 3&lt;/strong&gt;&lt;/td&gt;\n      &lt;td&gt;Exposición oral&lt;/td&gt;\n      &lt;td&gt;2 horas (Semana 2)&lt;/td&gt;\n      &lt;td&gt;Defensa oral ante el grupo usando la pizarra digital.&lt;/td&gt;\n    &lt;/tr&gt;\n  &lt;/tbody&gt;\n&lt;/table&gt;&quot;}</jsonProperties>
+            </odeComponent>
+          </odeComponents>
+        </odePagStructure>
+      </odePagStructures>
+    </odeNavStructure>
+    <odeNavStructure>
+      <id>9af9d859-5418-413f-8167-3f4778b37689</id>
+      <parentId>d27ba091-4aff-4856-adf3-a9be8501436e</parentId>
+      <title>6. Criterios de Evaluación (Tarea 6.1)</title>
+      <navOrder>6</navOrder>
+      <iconName></iconName>
+      <odePagStructures>
+        <odePagStructure>
+          <id>4254f232-3639-41ab-a3a1-bae4f5c9b3ea</id>
+          <odeNavStructureId>9af9d859-5418-413f-8167-3f4778b37689</odeNavStructureId>
+          <blockName>Texto</blockName>
+          <blockOrder>1</blockOrder>
+          <odeComponents>
+            <odeComponent>
+              <id>a8fc6264-5928-4b33-9cee-49359ee8e241</id>
+              <odePagStructureId>4254f232-3639-41ab-a3a1-bae4f5c9b3ea</odePagStructureId>
+              <odeComponentOrder>1</odeComponentOrder>
+              <typeName>text</typeName>
+              <htmlView>&lt;h2&gt;Criterios de Evaluación Asociados a las Tareas (Tarea 6.1)&lt;/h2&gt;
+&lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; style=&quot;width:100%; border-collapse:collapse;&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr style=&quot;background-color:#1a5276; color:#ffffff;&quot;&gt;
+      &lt;th&gt;Tarea&lt;/th&gt;
+      &lt;th&gt;Criterio de Evaluación&lt;/th&gt;
+      &lt;th&gt;Agrupamiento&lt;/th&gt;
+      &lt;th&gt;Tiempo Aproximado&lt;/th&gt;
+      &lt;th&gt;Herramienta Sugerida al Alumnado&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Investigación de las lenguas&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;6.1, 6.2, 6.3, 1.2&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;Individual&lt;/td&gt;
+      &lt;td&gt;8 h&lt;/td&gt;
+      &lt;td&gt;Google Classroom, buscadores de Google, Documentos de Google.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Presentación&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;5.1&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;Individual&lt;/td&gt;
+      &lt;td&gt;4 horas&lt;/td&gt;
+      &lt;td&gt;Ordenadores para poder realizar la presentación en Canva.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Exposición&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;3.1&lt;/strong&gt;&lt;/td&gt;
+      &lt;td&gt;Individual&lt;/td&gt;
+      &lt;td&gt;2 horas&lt;/td&gt;
+      &lt;td&gt;Pizarra digital para reproducir su exposición en Canva.&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3&gt;Resolución de problemas técnicos en el aula&lt;/h3&gt;
+&lt;p&gt;Además de contar con el rol mediador del docente para ayudar al alumnado, se establecerá el &lt;strong&gt;aprendizaje colaborativo&lt;/strong&gt; en el que los alumnos y alumnas se ayudarán unos a otros, evitando así que todo el mundo requiera a la profesora simultáneamente y que la clase se convierta en un caos digital.&lt;/p&gt;</htmlView>
+              <jsonProperties>{&quot;content&quot;: &quot;&lt;h2&gt;Criterios de Evaluación Asociados a las Tareas (Tarea 6.1)&lt;/h2&gt;\n&lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; style=&quot;width:100%; border-collapse:collapse;&quot;&gt;\n  &lt;thead&gt;\n    &lt;tr style=&quot;background-color:#1a5276; color:#ffffff;&quot;&gt;\n      &lt;th&gt;Tarea&lt;/th&gt;\n      &lt;th&gt;Criterio de Evaluación&lt;/th&gt;\n      &lt;th&gt;Agrupamiento&lt;/th&gt;\n      &lt;th&gt;Tiempo Aproximado&lt;/th&gt;\n      &lt;th&gt;Herramienta Sugerida al Alumnado&lt;/th&gt;\n    &lt;/tr&gt;\n  &lt;/thead&gt;\n  &lt;tbody&gt;\n    &lt;tr&gt;\n      &lt;td&gt;Investigación de las lenguas&lt;/td&gt;\n      &lt;td&gt;&lt;strong&gt;6.1, 6.2, 6.3, 1.2&lt;/strong&gt;&lt;/td&gt;\n      &lt;td&gt;Individual&lt;/td&gt;\n      &lt;td&gt;8 h&lt;/td&gt;\n      &lt;td&gt;Google Classroom, buscadores de Google, Documentos de Google.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;Presentación&lt;/td&gt;\n      &lt;td&gt;&lt;strong&gt;5.1&lt;/strong&gt;&lt;/td&gt;\n      &lt;td&gt;Individual&lt;/td&gt;\n      &lt;td&gt;4 horas&lt;/td&gt;\n      &lt;td&gt;Ordenadores para poder realizar la presentación en Canva.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;Exposición&lt;/td&gt;\n      &lt;td&gt;&lt;strong&gt;3.1&lt;/strong&gt;&lt;/td&gt;\n      &lt;td&gt;Individual&lt;/td&gt;\n      &lt;td&gt;2 horas&lt;/td&gt;\n      &lt;td&gt;Pizarra digital para reproducir su exposición en Canva.&lt;/td&gt;\n    &lt;/tr&gt;\n  &lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h3&gt;Resolución de problemas técnicos en el aula&lt;/h3&gt;\n&lt;p&gt;Además de contar con el rol mediador del docente para ayudar al alumnado, se establecerá el &lt;strong&gt;aprendizaje colaborativo&lt;/strong&gt; en el que los alumnos y alumnas se ayudarán unos a otros, evitando así que todo el mundo requiera a la profesora simultáneamente y que la clase se convierta en un caos digital.&lt;/p&gt;&quot;}</jsonProperties>
+            </odeComponent>
+          </odeComponents>
+        </odePagStructure>
+      </odePagStructures>
+    </odeNavStructure>
+    <odeNavStructure>
+      <id>2bb1a356-4627-404e-b65a-8499ce1ad0f5</id>
+      <parentId>d27ba091-4aff-4856-adf3-a9be8501436e</parentId>
+      <title>7. Instrumentos de Evaluación (Tarea 8.1)</title>
+      <navOrder>7</navOrder>
+      <iconName></iconName>
+      <odePagStructures>
+        <odePagStructure>
+          <id>db1a47b6-8c8f-4b99-aa53-8bc1266492c6</id>
+          <odeNavStructureId>2bb1a356-4627-404e-b65a-8499ce1ad0f5</odeNavStructureId>
+          <blockName>Texto</blockName>
+          <blockOrder>1</blockOrder>
+          <odeComponents>
+            <odeComponent>
+              <id>4fdc3f7f-2851-4553-b9e9-a56e4f2dc3e7</id>
+              <odePagStructureId>db1a47b6-8c8f-4b99-aa53-8bc1266492c6</odePagStructureId>
+              <odeComponentOrder>1</odeComponentOrder>
+              <typeName>text</typeName>
+              <htmlView>&lt;h2&gt;Instrumentos de Evaluación (Tarea 8.1)&lt;/h2&gt;
+&lt;p&gt;Para evaluar tanto el proceso de investigación como el producto final y su defensa oral, se utilizarán dos instrumentos de evaluación:&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;Cuaderno del docente (Registro anecdótico y observación directa):&lt;/strong&gt; Toma de notas diaria mediante observación directa sobre cómo se desarrolla la investigación de cada alumno/a, su trabajo en las sesiones diarias y el grado de autonomía alcanzado respecto a las nuevas tecnologías.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Rúbrica de evaluación de la exposición oral:&lt;/strong&gt; Instrumento estructurado para calificar la exposición oral del alumnado y su apoyo visual en Canva.&lt;/li&gt;
+&lt;/ol&gt;</htmlView>
+              <jsonProperties>{&quot;content&quot;: &quot;&lt;h2&gt;Instrumentos de Evaluación (Tarea 8.1)&lt;/h2&gt;\n&lt;p&gt;Para evaluar tanto el proceso de investigación como el producto final y su defensa oral, se utilizarán dos instrumentos de evaluación:&lt;/p&gt;\n&lt;ol&gt;\n  &lt;li&gt;&lt;strong&gt;Cuaderno del docente (Registro anecdótico y observación directa):&lt;/strong&gt; Toma de notas diaria mediante observación directa sobre cómo se desarrolla la investigación de cada alumno/a, su trabajo en las sesiones diarias y el grado de autonomía alcanzado respecto a las nuevas tecnologías.&lt;/li&gt;\n  &lt;li&gt;&lt;strong&gt;Rúbrica de evaluación de la exposición oral:&lt;/strong&gt; Instrumento estructurado para calificar la exposición oral del alumnado y su apoyo visual en Canva.&lt;/li&gt;\n&lt;/ol&gt;&quot;}</jsonProperties>
+            </odeComponent>
+          </odeComponents>
+        </odePagStructure>
+      </odePagStructures>
+    </odeNavStructure>
+  </odeNavStructures>
+</ode>
